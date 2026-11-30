@@ -1,113 +1,337 @@
 ﻿identifier,measure,group.subject,period.start,period.end,measureScore.rate,measureScore.denominator,group.code,PractitionerRole.code
-cmr-20250826-c8bf8917,attendance-01,DLHS,2025-08-26,2025-08-26,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250902-3f265aea,attendance-01,DLHS,2025-09-02,2025-09-02,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250909-57009536,attendance-01,DLHS,2025-09-09,2025-09-09,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250916-43c3b753,attendance-01,DLHS,2025-09-16,2025-09-16,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250923-1e58b848,attendance-01,DLHS,2025-09-23,2025-09-23,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250930-0ed5dc6c,attendance-01,DLHS,2025-09-30,2025-09-30,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251007-9f7ee4bf,attendance-01,DLHS,2025-10-07,2025-10-07,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251021-01a8dd96,attendance-01,DLHS,2025-10-21,2025-10-21,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251028-7928fddd,attendance-01,DLHS,2025-10-28,2025-10-28,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251104-90b9405e,attendance-01,DLHS,2025-11-04,2025-11-04,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251111-c955eabd,attendance-01,DLHS,2025-11-11,2025-11-11,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251118-8454d53e,attendance-01,DLHS,2025-11-18,2025-11-18,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251125-3c536a36,attendance-01,DLHS,2025-11-25,2025-11-25,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20251202-be14b3a9,attendance-01,DLHS,2025-12-02,2025-12-02,0.8,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260113-0385666c,attendance-01,DLHS,2026-01-13,2026-01-13,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260120-39902df5,attendance-01,DLHS,2026-01-20,2026-01-20,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260127-01f10cc6,attendance-01,DLHS,2026-01-27,2026-01-27,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260203-0522109c,attendance-01,DLHS,2026-02-03,2026-02-03,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260210-3e115f75,attendance-01,DLHS,2026-02-10,2026-02-10,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260217-8ac6e211,attendance-01,DLHS,2026-02-17,2026-02-17,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260224-1578072d,attendance-01,DLHS,2026-02-24,2026-02-24,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260310-45fb2eb1,attendance-01,DLHS,2026-03-10,2026-03-10,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260317-fbb2a92b,attendance-01,DLHS,2026-03-17,2026-03-17,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260324-e7784a43,attendance-01,DLHS,2026-03-24,2026-03-24,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260331-9f39436f,attendance-01,DLHS,2026-03-31,2026-03-31,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260407-b1d5318e,attendance-01,DLHS,2026-04-07,2026-04-07,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260414-ae809563,attendance-01,DLHS,2026-04-14,2026-04-14,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20260421-a59f10e0,attendance-01,DLHS,2026-04-21,2026-04-21,0.8,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
-cmr-20250826-fee24f41,attendance-01,DLHS,2025-08-26,2025-08-26,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250902-8f1fdbce,attendance-01,DLHS,2025-09-02,2025-09-02,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250909-0c9c1b78,attendance-01,DLHS,2025-09-09,2025-09-09,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250916-78847ab3,attendance-01,DLHS,2025-09-16,2025-09-16,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250923-ff3f0ab1,attendance-01,DLHS,2025-09-23,2025-09-23,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250930-820b344e,attendance-01,DLHS,2025-09-30,2025-09-30,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251007-59588a11,attendance-01,DLHS,2025-10-07,2025-10-07,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251021-99d8b8d4,attendance-01,DLHS,2025-10-21,2025-10-21,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251028-216c5325,attendance-01,DLHS,2025-10-28,2025-10-28,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251104-234fd657,attendance-01,DLHS,2025-11-04,2025-11-04,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251111-18259f86,attendance-01,DLHS,2025-11-11,2025-11-11,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251118-66158f9a,attendance-01,DLHS,2025-11-18,2025-11-18,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251125-796ac1a2,attendance-01,DLHS,2025-11-25,2025-11-25,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20251202-0129cae0,attendance-01,DLHS,2025-12-02,2025-12-02,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260113-56882f0d,attendance-01,DLHS,2026-01-13,2026-01-13,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260120-4641ed69,attendance-01,DLHS,2026-01-20,2026-01-20,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260127-49a7cf33,attendance-01,DLHS,2026-01-27,2026-01-27,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260203-325df613,attendance-01,DLHS,2026-02-03,2026-02-03,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260210-84d5f0e7,attendance-01,DLHS,2026-02-10,2026-02-10,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260217-eae68888,attendance-01,DLHS,2026-02-17,2026-02-17,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260224-d2e61606,attendance-01,DLHS,2026-02-24,2026-02-24,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260310-4f43aff5,attendance-01,DLHS,2026-03-10,2026-03-10,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260317-b5202f17,attendance-01,DLHS,2026-03-17,2026-03-17,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260324-4acb8940,attendance-01,DLHS,2026-03-24,2026-03-24,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260331-cf5dfbdd,attendance-01,DLHS,2026-03-31,2026-03-31,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260407-fee51fc9,attendance-01,DLHS,2026-04-07,2026-04-07,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260414-082a3ce3,attendance-01,DLHS,2026-04-14,2026-04-14,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20260421-486da31a,attendance-01,DLHS,2026-04-21,2026-04-21,0.8,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
-cmr-20250826-80c4a3e0,attendance-01,DLHS,2025-08-26,2025-08-26,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20250902-1dca4e6c,attendance-01,DLHS,2025-09-02,2025-09-02,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20250909-31c9fb8e,attendance-01,DLHS,2025-09-09,2025-09-09,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20250916-e2dcc28c,attendance-01,DLHS,2025-09-16,2025-09-16,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20250923-de9adba9,attendance-01,DLHS,2025-09-23,2025-09-23,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20250930-4a548ca8,attendance-01,DLHS,2025-09-30,2025-09-30,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251007-f4d20919,attendance-01,DLHS,2025-10-07,2025-10-07,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251021-6f366006,attendance-01,DLHS,2025-10-21,2025-10-21,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251028-e11a0dd4,attendance-01,DLHS,2025-10-28,2025-10-28,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251104-bec82a45,attendance-01,DLHS,2025-11-04,2025-11-04,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251111-f1949d8c,attendance-01,DLHS,2025-11-11,2025-11-11,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251118-64e0098c,attendance-01,DLHS,2025-11-18,2025-11-18,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251125-f6bace96,attendance-01,DLHS,2025-11-25,2025-11-25,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20251202-77a8737b,attendance-01,DLHS,2025-12-02,2025-12-02,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260113-05a4986f,attendance-01,DLHS,2026-01-13,2026-01-13,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260120-d9dc38f6,attendance-01,DLHS,2026-01-20,2026-01-20,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260127-3c8fb13e,attendance-01,DLHS,2026-01-27,2026-01-27,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260203-697bb740,attendance-01,DLHS,2026-02-03,2026-02-03,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260210-73734403,attendance-01,DLHS,2026-02-10,2026-02-10,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260217-29282042,attendance-01,DLHS,2026-02-17,2026-02-17,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260224-4dedf9b5,attendance-01,DLHS,2026-02-24,2026-02-24,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260310-54aa7baa,attendance-01,DLHS,2026-03-10,2026-03-10,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260317-8efe2595,attendance-01,DLHS,2026-03-17,2026-03-17,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260324-2ed96ed2,attendance-01,DLHS,2026-03-24,2026-03-24,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260331-6463b785,attendance-01,DLHS,2026-03-31,2026-03-31,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260407-f4559408,attendance-01,DLHS,2026-04-07,2026-04-07,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260414-6fc16c00,attendance-01,DLHS,2026-04-14,2026-04-14,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr-20260421-7783b4a2,attendance-01,DLHS,2026-04-21,2026-04-21,0.8,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
-cmr--20250826-9f9d7c38,attendance-01,DLHS,2025-08-26,2025-08-26,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20250902-8bf4f79d,attendance-01,DLHS,2025-09-02,2025-09-02,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20250909-548bad1a,attendance-01,DLHS,2025-09-09,2025-09-09,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20250916-92a7e4f8,attendance-01,DLHS,2025-09-16,2025-09-16,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20250923-3e3acce8,attendance-01,DLHS,2025-09-23,2025-09-23,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20250930-c7862eb2,attendance-01,DLHS,2025-09-30,2025-09-30,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251007-823087b4,attendance-01,DLHS,2025-10-07,2025-10-07,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251021-1ec40baa,attendance-01,DLHS,2025-10-21,2025-10-21,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251028-8a932641,attendance-01,DLHS,2025-10-28,2025-10-28,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251104-813507e8,attendance-01,DLHS,2025-11-04,2025-11-04,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251111-845fb52f,attendance-01,DLHS,2025-11-11,2025-11-11,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251118-b590aaa9,attendance-01,DLHS,2025-11-18,2025-11-18,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251125-15e38d24,attendance-01,DLHS,2025-11-25,2025-11-25,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20251202-18d2b4db,attendance-01,DLHS,2025-12-02,2025-12-02,0.8,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260113-fcd5f628,attendance-01,DLHS,2026-01-13,2026-01-13,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260120-35c0ade6,attendance-01,DLHS,2026-01-20,2026-01-20,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260127-9692e1d6,attendance-01,DLHS,2026-01-27,2026-01-27,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260203-a2ad53a3,attendance-01,DLHS,2026-02-03,2026-02-03,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260210-7c33333b,attendance-01,DLHS,2026-02-10,2026-02-10,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260217-c4845b7a,attendance-01,DLHS,2026-02-17,2026-02-17,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260224-d3dee0d6,attendance-01,DLHS,2026-02-24,2026-02-24,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260310-54185fe4,attendance-01,DLHS,2026-03-10,2026-03-10,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260317-3f5eb9cb,attendance-01,DLHS,2026-03-17,2026-03-17,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260324-1086e5ce,attendance-01,DLHS,2026-03-24,2026-03-24,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260331-faa4ad78,attendance-01,DLHS,2026-03-31,2026-03-31,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260407-2af7ff0c,attendance-01,DLHS,2026-04-07,2026-04-07,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260414-97e54410,attendance-01,DLHS,2026-04-14,2026-04-14,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
-cmr--20260421-829f26ce,attendance-01,DLHS,2026-04-21,2026-04-21,0.8,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr-20250826-c8bf8917,attendance-01,DLHS,2025-08-26,2025-08-26,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250902-3f265aea,attendance-01,DLHS,2025-09-02,2025-09-02,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250909-57009536,attendance-01,DLHS,2025-09-09,2025-09-09,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250916-43c3b753,attendance-01,DLHS,2025-09-16,2025-09-16,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250923-1e58b848,attendance-01,DLHS,2025-09-23,2025-09-23,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250930-0ed5dc6c,attendance-01,DLHS,2025-09-30,2025-09-30,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251007-9f7ee4bf,attendance-01,DLHS,2025-10-07,2025-10-07,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251021-01a8dd96,attendance-01,DLHS,2025-10-21,2025-10-21,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251028-7928fddd,attendance-01,DLHS,2025-10-28,2025-10-28,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251104-90b9405e,attendance-01,DLHS,2025-11-04,2025-11-04,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251111-c955eabd,attendance-01,DLHS,2025-11-11,2025-11-11,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251118-8454d53e,attendance-01,DLHS,2025-11-18,2025-11-18,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251125-3c536a36,attendance-01,DLHS,2025-11-25,2025-11-25,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20251202-be14b3a9,attendance-01,DLHS,2025-12-02,2025-12-02,0.15,116,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260113-0385666c,attendance-01,DLHS,2026-01-13,2026-01-13,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260120-39902df5,attendance-01,DLHS,2026-01-20,2026-01-20,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260127-01f10cc6,attendance-01,DLHS,2026-01-27,2026-01-27,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260203-0522109c,attendance-01,DLHS,2026-02-03,2026-02-03,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260210-3e115f75,attendance-01,DLHS,2026-02-10,2026-02-10,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260217-8ac6e211,attendance-01,DLHS,2026-02-17,2026-02-17,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260224-1578072d,attendance-01,DLHS,2026-02-24,2026-02-24,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260310-45fb2eb1,attendance-01,DLHS,2026-03-10,2026-03-10,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260317-fbb2a92b,attendance-01,DLHS,2026-03-17,2026-03-17,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260324-e7784a43,attendance-01,DLHS,2026-03-24,2026-03-24,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260331-9f39436f,attendance-01,DLHS,2026-03-31,2026-03-31,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260407-b1d5318e,attendance-01,DLHS,2026-04-07,2026-04-07,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260414-ae809563,attendance-01,DLHS,2026-04-14,2026-04-14,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20260421-a59f10e0,attendance-01,DLHS,2026-04-21,2026-04-21,0.15,114,http://purl.obolibrary.org/obo/PSDO_0000094,DLHS member
+cmr-20250826-fee24f41,attendance-01,DLHS,2025-08-26,2025-08-26,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250902-8f1fdbce,attendance-01,DLHS,2025-09-02,2025-09-02,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250909-0c9c1b78,attendance-01,DLHS,2025-09-09,2025-09-09,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250916-78847ab3,attendance-01,DLHS,2025-09-16,2025-09-16,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250923-ff3f0ab1,attendance-01,DLHS,2025-09-23,2025-09-23,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250930-820b344e,attendance-01,DLHS,2025-09-30,2025-09-30,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251007-59588a11,attendance-01,DLHS,2025-10-07,2025-10-07,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251021-99d8b8d4,attendance-01,DLHS,2025-10-21,2025-10-21,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251028-216c5325,attendance-01,DLHS,2025-10-28,2025-10-28,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251104-234fd657,attendance-01,DLHS,2025-11-04,2025-11-04,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251111-18259f86,attendance-01,DLHS,2025-11-11,2025-11-11,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251118-66158f9a,attendance-01,DLHS,2025-11-18,2025-11-18,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251125-796ac1a2,attendance-01,DLHS,2025-11-25,2025-11-25,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20251202-0129cae0,attendance-01,DLHS,2025-12-02,2025-12-02,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260113-56882f0d,attendance-01,DLHS,2026-01-13,2026-01-13,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260120-4641ed69,attendance-01,DLHS,2026-01-20,2026-01-20,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260127-49a7cf33,attendance-01,DLHS,2026-01-27,2026-01-27,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260203-325df613,attendance-01,DLHS,2026-02-03,2026-02-03,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260210-84d5f0e7,attendance-01,DLHS,2026-02-10,2026-02-10,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260217-eae68888,attendance-01,DLHS,2026-02-17,2026-02-17,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260224-d2e61606,attendance-01,DLHS,2026-02-24,2026-02-24,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260310-4f43aff5,attendance-01,DLHS,2026-03-10,2026-03-10,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260317-b5202f17,attendance-01,DLHS,2026-03-17,2026-03-17,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260324-4acb8940,attendance-01,DLHS,2026-03-24,2026-03-24,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260331-cf5dfbdd,attendance-01,DLHS,2026-03-31,2026-03-31,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260407-fee51fc9,attendance-01,DLHS,2026-04-07,2026-04-07,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260414-082a3ce3,attendance-01,DLHS,2026-04-14,2026-04-14,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20260421-486da31a,attendance-01,DLHS,2026-04-21,2026-04-21,0.15,30,http://purl.obolibrary.org/obo/PSDO_0000094,Faculty
+cmr-20250826-80c4a3e0,attendance-01,DLHS,2025-08-26,2025-08-26,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20250902-1dca4e6c,attendance-01,DLHS,2025-09-02,2025-09-02,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20250909-31c9fb8e,attendance-01,DLHS,2025-09-09,2025-09-09,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20250916-e2dcc28c,attendance-01,DLHS,2025-09-16,2025-09-16,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20250923-de9adba9,attendance-01,DLHS,2025-09-23,2025-09-23,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20250930-4a548ca8,attendance-01,DLHS,2025-09-30,2025-09-30,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251007-f4d20919,attendance-01,DLHS,2025-10-07,2025-10-07,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251021-6f366006,attendance-01,DLHS,2025-10-21,2025-10-21,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251028-e11a0dd4,attendance-01,DLHS,2025-10-28,2025-10-28,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251104-bec82a45,attendance-01,DLHS,2025-11-04,2025-11-04,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251111-f1949d8c,attendance-01,DLHS,2025-11-11,2025-11-11,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251118-64e0098c,attendance-01,DLHS,2025-11-18,2025-11-18,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251125-f6bace96,attendance-01,DLHS,2025-11-25,2025-11-25,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20251202-77a8737b,attendance-01,DLHS,2025-12-02,2025-12-02,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260113-05a4986f,attendance-01,DLHS,2026-01-13,2026-01-13,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260120-d9dc38f6,attendance-01,DLHS,2026-01-20,2026-01-20,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260127-3c8fb13e,attendance-01,DLHS,2026-01-27,2026-01-27,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260203-697bb740,attendance-01,DLHS,2026-02-03,2026-02-03,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260210-73734403,attendance-01,DLHS,2026-02-10,2026-02-10,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260217-29282042,attendance-01,DLHS,2026-02-17,2026-02-17,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260224-4dedf9b5,attendance-01,DLHS,2026-02-24,2026-02-24,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260310-54aa7baa,attendance-01,DLHS,2026-03-10,2026-03-10,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260317-8efe2595,attendance-01,DLHS,2026-03-17,2026-03-17,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260324-2ed96ed2,attendance-01,DLHS,2026-03-24,2026-03-24,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260331-6463b785,attendance-01,DLHS,2026-03-31,2026-03-31,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260407-f4559408,attendance-01,DLHS,2026-04-07,2026-04-07,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260414-6fc16c00,attendance-01,DLHS,2026-04-14,2026-04-14,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr-20260421-7783b4a2,attendance-01,DLHS,2026-04-21,2026-04-21,0.15,25,http://purl.obolibrary.org/obo/PSDO_0000094,Staff
+cmr--20250826-9f9d7c38,attendance-01,DLHS,2025-08-26,2025-08-26,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20250902-8bf4f79d,attendance-01,DLHS,2025-09-02,2025-09-02,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20250909-548bad1a,attendance-01,DLHS,2025-09-09,2025-09-09,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20250916-92a7e4f8,attendance-01,DLHS,2025-09-16,2025-09-16,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20250923-3e3acce8,attendance-01,DLHS,2025-09-23,2025-09-23,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20250930-c7862eb2,attendance-01,DLHS,2025-09-30,2025-09-30,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251007-823087b4,attendance-01,DLHS,2025-10-07,2025-10-07,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251021-1ec40baa,attendance-01,DLHS,2025-10-21,2025-10-21,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251028-8a932641,attendance-01,DLHS,2025-10-28,2025-10-28,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251104-813507e8,attendance-01,DLHS,2025-11-04,2025-11-04,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251111-845fb52f,attendance-01,DLHS,2025-11-11,2025-11-11,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251118-b590aaa9,attendance-01,DLHS,2025-11-18,2025-11-18,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251125-15e38d24,attendance-01,DLHS,2025-11-25,2025-11-25,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20251202-18d2b4db,attendance-01,DLHS,2025-12-02,2025-12-02,0.15,61,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260113-fcd5f628,attendance-01,DLHS,2026-01-13,2026-01-13,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260120-35c0ade6,attendance-01,DLHS,2026-01-20,2026-01-20,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260127-9692e1d6,attendance-01,DLHS,2026-01-27,2026-01-27,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260203-a2ad53a3,attendance-01,DLHS,2026-02-03,2026-02-03,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260210-7c33333b,attendance-01,DLHS,2026-02-10,2026-02-10,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260217-c4845b7a,attendance-01,DLHS,2026-02-17,2026-02-17,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260224-d3dee0d6,attendance-01,DLHS,2026-02-24,2026-02-24,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260310-54185fe4,attendance-01,DLHS,2026-03-10,2026-03-10,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260317-3f5eb9cb,attendance-01,DLHS,2026-03-17,2026-03-17,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260324-1086e5ce,attendance-01,DLHS,2026-03-24,2026-03-24,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260331-faa4ad78,attendance-01,DLHS,2026-03-31,2026-03-31,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260407-2af7ff0c,attendance-01,DLHS,2026-04-07,2026-04-07,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260414-97e54410,attendance-01,DLHS,2026-04-14,2026-04-14,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr--20260421-829f26ce,attendance-01,DLHS,2026-04-21,2026-04-21,0.15,59,http://purl.obolibrary.org/obo/PSDO_0000094,Student
+cmr-20250826-c8bf8917-peer-0126,attendance-01,DLHS,2025-08-26,2025-08-26,0.354936248,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250826-c8bf8917-peer-0129,attendance-01,DLHS,2025-08-26,2025-08-26,0.410666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250902-3f265aea-peer-0126,attendance-01,DLHS,2025-09-02,2025-09-02,0.430491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250902-3f265aea-peer-0129,attendance-01,DLHS,2025-09-02,2025-09-02,0.496000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250909-57009536-peer-0126,attendance-01,DLHS,2025-09-09,2025-09-09,0.250491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250909-57009536-peer-0129,attendance-01,DLHS,2025-09-09,2025-09-09,0.297180328,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250916-43c3b753-peer-0126,attendance-01,DLHS,2025-09-16,2025-09-16,0.241129326,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250916-43c3b753-peer-0129,attendance-01,DLHS,2025-09-16,2025-09-16,0.327344262,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250923-1e58b848-peer-0126,attendance-01,DLHS,2025-09-23,2025-09-23,0.269653916,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250923-1e58b848-peer-0129,attendance-01,DLHS,2025-09-23,2025-09-23,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250930-0ed5dc6c-peer-0126,attendance-01,DLHS,2025-09-30,2025-09-30,0.253260474,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20250930-0ed5dc6c-peer-0129,attendance-01,DLHS,2025-09-30,2025-09-30,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251007-9f7ee4bf-peer-0126,attendance-01,DLHS,2025-10-07,2025-10-07,0.301311475,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251007-9f7ee4bf-peer-0129,attendance-01,DLHS,2025-10-07,2025-10-07,0.412000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251021-01a8dd96-peer-0126,attendance-01,DLHS,2025-10-21,2025-10-21,0.324007286,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251021-01a8dd96-peer-0129,attendance-01,DLHS,2025-10-21,2025-10-21,0.354666667,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251028-7928fddd-peer-0126,attendance-01,DLHS,2025-10-28,2025-10-28,0.242331512,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251028-7928fddd-peer-0129,attendance-01,DLHS,2025-10-28,2025-10-28,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251104-90b9405e-peer-0126,attendance-01,DLHS,2025-11-04,2025-11-04,0.245391621,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251104-90b9405e-peer-0129,attendance-01,DLHS,2025-11-04,2025-11-04,0.261333334,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251111-c955eabd-peer-0126,attendance-01,DLHS,2025-11-11,2025-11-11,0.232240437,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251111-c955eabd-peer-0129,attendance-01,DLHS,2025-11-11,2025-11-11,0.280000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251118-8454d53e-peer-0126,attendance-01,DLHS,2025-11-18,2025-11-18,0.238907104,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251118-8454d53e-peer-0129,attendance-01,DLHS,2025-11-18,2025-11-18,0.296000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251125-3c536a36-peer-0126,attendance-01,DLHS,2025-11-25,2025-11-25,0.267613843,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251125-3c536a36-peer-0129,attendance-01,DLHS,2025-11-25,2025-11-25,0.314666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20251202-be14b3a9-peer-0126,attendance-01,DLHS,2025-12-02,2025-12-02,0.155664845,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20251202-be14b3a9-peer-0129,attendance-01,DLHS,2025-12-02,2025-12-02,0.177595629,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260113-0385666c-peer-0126,attendance-01,DLHS,2026-01-13,2026-01-13,0.163540490,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260113-0385666c-peer-0129,attendance-01,DLHS,2026-01-13,2026-01-13,0.216497175,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260120-39902df5-peer-0126,attendance-01,DLHS,2026-01-20,2026-01-20,0.204745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260120-39902df5-peer-0129,attendance-01,DLHS,2026-01-20,2026-01-20,0.243389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260127-01f10cc6-peer-0126,attendance-01,DLHS,2026-01-27,2026-01-27,0.191600753,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260127-01f10cc6-peer-0129,attendance-01,DLHS,2026-01-27,2026-01-27,0.263841808,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260203-0522109c-peer-0126,attendance-01,DLHS,2026-02-03,2026-02-03,0.391789077,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260203-0522109c-peer-0129,attendance-01,DLHS,2026-02-03,2026-02-03,0.491073446,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260210-3e115f75-peer-0126,attendance-01,DLHS,2026-02-10,2026-02-10,0.191224105,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260210-3e115f75-peer-0129,attendance-01,DLHS,2026-02-10,2026-02-10,0.230734463,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260217-8ac6e211-peer-0126,attendance-01,DLHS,2026-02-17,2026-02-17,0.240301318,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260217-8ac6e211-peer-0129,attendance-01,DLHS,2026-02-17,2026-02-17,0.264180791,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260224-1578072d-peer-0126,attendance-01,DLHS,2026-02-24,2026-02-24,0.187796610,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260224-1578072d-peer-0129,attendance-01,DLHS,2026-02-24,2026-02-24,0.202711865,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260310-45fb2eb1-peer-0126,attendance-01,DLHS,2026-03-10,2026-03-10,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260310-45fb2eb1-peer-0129,attendance-01,DLHS,2026-03-10,2026-03-10,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260317-fbb2a92b-peer-0126,attendance-01,DLHS,2026-03-17,2026-03-17,0.172617703,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260317-fbb2a92b-peer-0129,attendance-01,DLHS,2026-03-17,2026-03-17,0.250282486,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260324-e7784a43-peer-0126,attendance-01,DLHS,2026-03-24,2026-03-24,0.144745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260324-e7784a43-peer-0129,attendance-01,DLHS,2026-03-24,2026-03-24,0.223389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260331-9f39436f-peer-0126,attendance-01,DLHS,2026-03-31,2026-03-31,0.190395480,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260331-9f39436f-peer-0129,attendance-01,DLHS,2026-03-31,2026-03-31,0.256949153,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260407-b1d5318e-peer-0126,attendance-01,DLHS,2026-04-07,2026-04-07,0.146779661,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260407-b1d5318e-peer-0129,attendance-01,DLHS,2026-04-07,2026-04-07,0.200271186,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260414-ae809563-peer-0126,attendance-01,DLHS,2026-04-14,2026-04-14,0.172241055,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260414-ae809563-peer-0129,attendance-01,DLHS,2026-04-14,2026-04-14,0.227344633,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20260421-a59f10e0-peer-0126,attendance-01,DLHS,2026-04-21,2026-04-21,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,DLHS member
+cmr-20260421-a59f10e0-peer-0129,attendance-01,DLHS,2026-04-21,2026-04-21,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,DLHS member
+cmr-20250826-fee24f41-peer-0126,attendance-01,DLHS,2025-08-26,2025-08-26,0.354936248,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250826-fee24f41-peer-0129,attendance-01,DLHS,2025-08-26,2025-08-26,0.410666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250902-8f1fdbce-peer-0126,attendance-01,DLHS,2025-09-02,2025-09-02,0.430491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250902-8f1fdbce-peer-0129,attendance-01,DLHS,2025-09-02,2025-09-02,0.496000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250909-0c9c1b78-peer-0126,attendance-01,DLHS,2025-09-09,2025-09-09,0.250491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250909-0c9c1b78-peer-0129,attendance-01,DLHS,2025-09-09,2025-09-09,0.297180328,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250916-78847ab3-peer-0126,attendance-01,DLHS,2025-09-16,2025-09-16,0.241129326,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250916-78847ab3-peer-0129,attendance-01,DLHS,2025-09-16,2025-09-16,0.327344262,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250923-ff3f0ab1-peer-0126,attendance-01,DLHS,2025-09-23,2025-09-23,0.269653916,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250923-ff3f0ab1-peer-0129,attendance-01,DLHS,2025-09-23,2025-09-23,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250930-820b344e-peer-0126,attendance-01,DLHS,2025-09-30,2025-09-30,0.253260474,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20250930-820b344e-peer-0129,attendance-01,DLHS,2025-09-30,2025-09-30,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251007-59588a11-peer-0126,attendance-01,DLHS,2025-10-07,2025-10-07,0.301311475,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251007-59588a11-peer-0129,attendance-01,DLHS,2025-10-07,2025-10-07,0.412000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251021-99d8b8d4-peer-0126,attendance-01,DLHS,2025-10-21,2025-10-21,0.324007286,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251021-99d8b8d4-peer-0129,attendance-01,DLHS,2025-10-21,2025-10-21,0.354666667,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251028-216c5325-peer-0126,attendance-01,DLHS,2025-10-28,2025-10-28,0.242331512,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251028-216c5325-peer-0129,attendance-01,DLHS,2025-10-28,2025-10-28,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251104-234fd657-peer-0126,attendance-01,DLHS,2025-11-04,2025-11-04,0.245391621,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251104-234fd657-peer-0129,attendance-01,DLHS,2025-11-04,2025-11-04,0.261333334,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251111-18259f86-peer-0126,attendance-01,DLHS,2025-11-11,2025-11-11,0.232240437,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251111-18259f86-peer-0129,attendance-01,DLHS,2025-11-11,2025-11-11,0.280000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251118-66158f9a-peer-0126,attendance-01,DLHS,2025-11-18,2025-11-18,0.238907104,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251118-66158f9a-peer-0129,attendance-01,DLHS,2025-11-18,2025-11-18,0.296000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251125-796ac1a2-peer-0126,attendance-01,DLHS,2025-11-25,2025-11-25,0.267613843,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251125-796ac1a2-peer-0129,attendance-01,DLHS,2025-11-25,2025-11-25,0.314666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20251202-0129cae0-peer-0126,attendance-01,DLHS,2025-12-02,2025-12-02,0.155664845,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20251202-0129cae0-peer-0129,attendance-01,DLHS,2025-12-02,2025-12-02,0.177595629,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260113-56882f0d-peer-0126,attendance-01,DLHS,2026-01-13,2026-01-13,0.163540490,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260113-56882f0d-peer-0129,attendance-01,DLHS,2026-01-13,2026-01-13,0.216497175,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260120-4641ed69-peer-0126,attendance-01,DLHS,2026-01-20,2026-01-20,0.204745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260120-4641ed69-peer-0129,attendance-01,DLHS,2026-01-20,2026-01-20,0.243389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260127-49a7cf33-peer-0126,attendance-01,DLHS,2026-01-27,2026-01-27,0.191600753,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260127-49a7cf33-peer-0129,attendance-01,DLHS,2026-01-27,2026-01-27,0.263841808,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260203-325df613-peer-0126,attendance-01,DLHS,2026-02-03,2026-02-03,0.391789077,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260203-325df613-peer-0129,attendance-01,DLHS,2026-02-03,2026-02-03,0.491073446,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260210-84d5f0e7-peer-0126,attendance-01,DLHS,2026-02-10,2026-02-10,0.191224105,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260210-84d5f0e7-peer-0129,attendance-01,DLHS,2026-02-10,2026-02-10,0.230734463,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260217-eae68888-peer-0126,attendance-01,DLHS,2026-02-17,2026-02-17,0.240301318,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260217-eae68888-peer-0129,attendance-01,DLHS,2026-02-17,2026-02-17,0.264180791,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260224-d2e61606-peer-0126,attendance-01,DLHS,2026-02-24,2026-02-24,0.187796610,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260224-d2e61606-peer-0129,attendance-01,DLHS,2026-02-24,2026-02-24,0.202711865,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260310-4f43aff5-peer-0126,attendance-01,DLHS,2026-03-10,2026-03-10,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260310-4f43aff5-peer-0129,attendance-01,DLHS,2026-03-10,2026-03-10,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260317-b5202f17-peer-0126,attendance-01,DLHS,2026-03-17,2026-03-17,0.172617703,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260317-b5202f17-peer-0129,attendance-01,DLHS,2026-03-17,2026-03-17,0.250282486,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260324-4acb8940-peer-0126,attendance-01,DLHS,2026-03-24,2026-03-24,0.144745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260324-4acb8940-peer-0129,attendance-01,DLHS,2026-03-24,2026-03-24,0.223389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260331-cf5dfbdd-peer-0126,attendance-01,DLHS,2026-03-31,2026-03-31,0.190395480,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260331-cf5dfbdd-peer-0129,attendance-01,DLHS,2026-03-31,2026-03-31,0.256949153,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260407-fee51fc9-peer-0126,attendance-01,DLHS,2026-04-07,2026-04-07,0.146779661,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260407-fee51fc9-peer-0129,attendance-01,DLHS,2026-04-07,2026-04-07,0.200271186,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260414-082a3ce3-peer-0126,attendance-01,DLHS,2026-04-14,2026-04-14,0.172241055,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260414-082a3ce3-peer-0129,attendance-01,DLHS,2026-04-14,2026-04-14,0.227344633,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20260421-486da31a-peer-0126,attendance-01,DLHS,2026-04-21,2026-04-21,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Faculty
+cmr-20260421-486da31a-peer-0129,attendance-01,DLHS,2026-04-21,2026-04-21,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Faculty
+cmr-20250826-80c4a3e0-peer-0126,attendance-01,DLHS,2025-08-26,2025-08-26,0.354936248,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250826-80c4a3e0-peer-0129,attendance-01,DLHS,2025-08-26,2025-08-26,0.410666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20250902-1dca4e6c-peer-0126,attendance-01,DLHS,2025-09-02,2025-09-02,0.430491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250902-1dca4e6c-peer-0129,attendance-01,DLHS,2025-09-02,2025-09-02,0.496000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20250909-31c9fb8e-peer-0126,attendance-01,DLHS,2025-09-09,2025-09-09,0.250491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250909-31c9fb8e-peer-0129,attendance-01,DLHS,2025-09-09,2025-09-09,0.297180328,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20250916-e2dcc28c-peer-0126,attendance-01,DLHS,2025-09-16,2025-09-16,0.241129326,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250916-e2dcc28c-peer-0129,attendance-01,DLHS,2025-09-16,2025-09-16,0.327344262,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20250923-de9adba9-peer-0126,attendance-01,DLHS,2025-09-23,2025-09-23,0.269653916,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250923-de9adba9-peer-0129,attendance-01,DLHS,2025-09-23,2025-09-23,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20250930-4a548ca8-peer-0126,attendance-01,DLHS,2025-09-30,2025-09-30,0.253260474,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20250930-4a548ca8-peer-0129,attendance-01,DLHS,2025-09-30,2025-09-30,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251007-f4d20919-peer-0126,attendance-01,DLHS,2025-10-07,2025-10-07,0.301311475,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251007-f4d20919-peer-0129,attendance-01,DLHS,2025-10-07,2025-10-07,0.412000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251021-6f366006-peer-0126,attendance-01,DLHS,2025-10-21,2025-10-21,0.324007286,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251021-6f366006-peer-0129,attendance-01,DLHS,2025-10-21,2025-10-21,0.354666667,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251028-e11a0dd4-peer-0126,attendance-01,DLHS,2025-10-28,2025-10-28,0.242331512,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251028-e11a0dd4-peer-0129,attendance-01,DLHS,2025-10-28,2025-10-28,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251104-bec82a45-peer-0126,attendance-01,DLHS,2025-11-04,2025-11-04,0.245391621,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251104-bec82a45-peer-0129,attendance-01,DLHS,2025-11-04,2025-11-04,0.261333334,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251111-f1949d8c-peer-0126,attendance-01,DLHS,2025-11-11,2025-11-11,0.232240437,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251111-f1949d8c-peer-0129,attendance-01,DLHS,2025-11-11,2025-11-11,0.280000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251118-64e0098c-peer-0126,attendance-01,DLHS,2025-11-18,2025-11-18,0.238907104,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251118-64e0098c-peer-0129,attendance-01,DLHS,2025-11-18,2025-11-18,0.296000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251125-f6bace96-peer-0126,attendance-01,DLHS,2025-11-25,2025-11-25,0.267613843,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251125-f6bace96-peer-0129,attendance-01,DLHS,2025-11-25,2025-11-25,0.314666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20251202-77a8737b-peer-0126,attendance-01,DLHS,2025-12-02,2025-12-02,0.155664845,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20251202-77a8737b-peer-0129,attendance-01,DLHS,2025-12-02,2025-12-02,0.177595629,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260113-05a4986f-peer-0126,attendance-01,DLHS,2026-01-13,2026-01-13,0.163540490,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260113-05a4986f-peer-0129,attendance-01,DLHS,2026-01-13,2026-01-13,0.216497175,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260120-d9dc38f6-peer-0126,attendance-01,DLHS,2026-01-20,2026-01-20,0.204745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260120-d9dc38f6-peer-0129,attendance-01,DLHS,2026-01-20,2026-01-20,0.243389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260127-3c8fb13e-peer-0126,attendance-01,DLHS,2026-01-27,2026-01-27,0.191600753,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260127-3c8fb13e-peer-0129,attendance-01,DLHS,2026-01-27,2026-01-27,0.263841808,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260203-697bb740-peer-0126,attendance-01,DLHS,2026-02-03,2026-02-03,0.391789077,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260203-697bb740-peer-0129,attendance-01,DLHS,2026-02-03,2026-02-03,0.491073446,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260210-73734403-peer-0126,attendance-01,DLHS,2026-02-10,2026-02-10,0.191224105,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260210-73734403-peer-0129,attendance-01,DLHS,2026-02-10,2026-02-10,0.230734463,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260217-29282042-peer-0126,attendance-01,DLHS,2026-02-17,2026-02-17,0.240301318,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260217-29282042-peer-0129,attendance-01,DLHS,2026-02-17,2026-02-17,0.264180791,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260224-4dedf9b5-peer-0126,attendance-01,DLHS,2026-02-24,2026-02-24,0.187796610,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260224-4dedf9b5-peer-0129,attendance-01,DLHS,2026-02-24,2026-02-24,0.202711865,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260310-54aa7baa-peer-0126,attendance-01,DLHS,2026-03-10,2026-03-10,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260310-54aa7baa-peer-0129,attendance-01,DLHS,2026-03-10,2026-03-10,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260317-8efe2595-peer-0126,attendance-01,DLHS,2026-03-17,2026-03-17,0.172617703,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260317-8efe2595-peer-0129,attendance-01,DLHS,2026-03-17,2026-03-17,0.250282486,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260324-2ed96ed2-peer-0126,attendance-01,DLHS,2026-03-24,2026-03-24,0.144745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260324-2ed96ed2-peer-0129,attendance-01,DLHS,2026-03-24,2026-03-24,0.223389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260331-6463b785-peer-0126,attendance-01,DLHS,2026-03-31,2026-03-31,0.190395480,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260331-6463b785-peer-0129,attendance-01,DLHS,2026-03-31,2026-03-31,0.256949153,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260407-f4559408-peer-0126,attendance-01,DLHS,2026-04-07,2026-04-07,0.146779661,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260407-f4559408-peer-0129,attendance-01,DLHS,2026-04-07,2026-04-07,0.200271186,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260414-6fc16c00-peer-0126,attendance-01,DLHS,2026-04-14,2026-04-14,0.172241055,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260414-6fc16c00-peer-0129,attendance-01,DLHS,2026-04-14,2026-04-14,0.227344633,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr-20260421-7783b4a2-peer-0126,attendance-01,DLHS,2026-04-21,2026-04-21,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Staff
+cmr-20260421-7783b4a2-peer-0129,attendance-01,DLHS,2026-04-21,2026-04-21,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Staff
+cmr--20250826-9f9d7c38-peer-0126,attendance-01,DLHS,2025-08-26,2025-08-26,0.354936248,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250826-9f9d7c38-peer-0129,attendance-01,DLHS,2025-08-26,2025-08-26,0.410666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20250902-8bf4f79d-peer-0126,attendance-01,DLHS,2025-09-02,2025-09-02,0.430491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250902-8bf4f79d-peer-0129,attendance-01,DLHS,2025-09-02,2025-09-02,0.496000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20250909-548bad1a-peer-0126,attendance-01,DLHS,2025-09-09,2025-09-09,0.250491803,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250909-548bad1a-peer-0129,attendance-01,DLHS,2025-09-09,2025-09-09,0.297180328,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20250916-92a7e4f8-peer-0126,attendance-01,DLHS,2025-09-16,2025-09-16,0.241129326,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250916-92a7e4f8-peer-0129,attendance-01,DLHS,2025-09-16,2025-09-16,0.327344262,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20250923-3e3acce8-peer-0126,attendance-01,DLHS,2025-09-23,2025-09-23,0.269653916,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250923-3e3acce8-peer-0129,attendance-01,DLHS,2025-09-23,2025-09-23,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20250930-c7862eb2-peer-0126,attendance-01,DLHS,2025-09-30,2025-09-30,0.253260474,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20250930-c7862eb2-peer-0129,attendance-01,DLHS,2025-09-30,2025-09-30,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251007-823087b4-peer-0126,attendance-01,DLHS,2025-10-07,2025-10-07,0.301311475,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251007-823087b4-peer-0129,attendance-01,DLHS,2025-10-07,2025-10-07,0.412000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251021-1ec40baa-peer-0126,attendance-01,DLHS,2025-10-21,2025-10-21,0.324007286,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251021-1ec40baa-peer-0129,attendance-01,DLHS,2025-10-21,2025-10-21,0.354666667,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251028-8a932641-peer-0126,attendance-01,DLHS,2025-10-28,2025-10-28,0.242331512,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251028-8a932641-peer-0129,attendance-01,DLHS,2025-10-28,2025-10-28,0.277333333,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251104-813507e8-peer-0126,attendance-01,DLHS,2025-11-04,2025-11-04,0.245391621,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251104-813507e8-peer-0129,attendance-01,DLHS,2025-11-04,2025-11-04,0.261333334,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251111-845fb52f-peer-0126,attendance-01,DLHS,2025-11-11,2025-11-11,0.232240437,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251111-845fb52f-peer-0129,attendance-01,DLHS,2025-11-11,2025-11-11,0.280000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251118-b590aaa9-peer-0126,attendance-01,DLHS,2025-11-18,2025-11-18,0.238907104,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251118-b590aaa9-peer-0129,attendance-01,DLHS,2025-11-18,2025-11-18,0.296000000,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251125-15e38d24-peer-0126,attendance-01,DLHS,2025-11-25,2025-11-25,0.267613843,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251125-15e38d24-peer-0129,attendance-01,DLHS,2025-11-25,2025-11-25,0.314666666,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20251202-18d2b4db-peer-0126,attendance-01,DLHS,2025-12-02,2025-12-02,0.155664845,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20251202-18d2b4db-peer-0129,attendance-01,DLHS,2025-12-02,2025-12-02,0.177595629,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260113-fcd5f628-peer-0126,attendance-01,DLHS,2026-01-13,2026-01-13,0.163540490,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260113-fcd5f628-peer-0129,attendance-01,DLHS,2026-01-13,2026-01-13,0.216497175,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260120-35c0ade6-peer-0126,attendance-01,DLHS,2026-01-20,2026-01-20,0.204745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260120-35c0ade6-peer-0129,attendance-01,DLHS,2026-01-20,2026-01-20,0.243389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260127-9692e1d6-peer-0126,attendance-01,DLHS,2026-01-27,2026-01-27,0.191600753,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260127-9692e1d6-peer-0129,attendance-01,DLHS,2026-01-27,2026-01-27,0.263841808,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260203-a2ad53a3-peer-0126,attendance-01,DLHS,2026-02-03,2026-02-03,0.391789077,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260203-a2ad53a3-peer-0129,attendance-01,DLHS,2026-02-03,2026-02-03,0.491073446,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260210-7c33333b-peer-0126,attendance-01,DLHS,2026-02-10,2026-02-10,0.191224105,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260210-7c33333b-peer-0129,attendance-01,DLHS,2026-02-10,2026-02-10,0.230734463,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260217-c4845b7a-peer-0126,attendance-01,DLHS,2026-02-17,2026-02-17,0.240301318,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260217-c4845b7a-peer-0129,attendance-01,DLHS,2026-02-17,2026-02-17,0.264180791,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260224-d3dee0d6-peer-0126,attendance-01,DLHS,2026-02-24,2026-02-24,0.187796610,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260224-d3dee0d6-peer-0129,attendance-01,DLHS,2026-02-24,2026-02-24,0.202711865,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260310-54185fe4-peer-0126,attendance-01,DLHS,2026-03-10,2026-03-10,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260310-54185fe4-peer-0129,attendance-01,DLHS,2026-03-10,2026-03-10,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260317-3f5eb9cb-peer-0126,attendance-01,DLHS,2026-03-17,2026-03-17,0.172617703,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260317-3f5eb9cb-peer-0129,attendance-01,DLHS,2026-03-17,2026-03-17,0.250282486,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260324-1086e5ce-peer-0126,attendance-01,DLHS,2026-03-24,2026-03-24,0.144745763,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260324-1086e5ce-peer-0129,attendance-01,DLHS,2026-03-24,2026-03-24,0.223389830,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260331-faa4ad78-peer-0126,attendance-01,DLHS,2026-03-31,2026-03-31,0.190395480,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260331-faa4ad78-peer-0129,attendance-01,DLHS,2026-03-31,2026-03-31,0.256949153,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260407-2af7ff0c-peer-0126,attendance-01,DLHS,2026-04-07,2026-04-07,0.146779661,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260407-2af7ff0c-peer-0129,attendance-01,DLHS,2026-04-07,2026-04-07,0.200271186,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260414-97e54410-peer-0126,attendance-01,DLHS,2026-04-14,2026-04-14,0.172241055,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260414-97e54410-peer-0129,attendance-01,DLHS,2026-04-14,2026-04-14,0.227344633,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student
+cmr--20260421-829f26ce-peer-0126,attendance-01,DLHS,2026-04-21,2026-04-21,0.157890772,3,http://purl.obolibrary.org/obo/PSDO_0000126,Student
+cmr--20260421-829f26ce-peer-0129,attendance-01,DLHS,2026-04-21,2026-04-21,0.202937853,3,http://purl.obolibrary.org/obo/PSDO_0000129,Student

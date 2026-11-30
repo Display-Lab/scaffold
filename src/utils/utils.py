@@ -349,7 +349,11 @@ def candidates_records(subject_graph: Graph) -> List[List]:
             "PerformanceGapSize",
             "PerformanceTrendSlope",
             "StreakLength",
+            "rate",
             "denominator",
+            "comparator_type",
+            "comparator_value"
+
         ]
     ]
 
@@ -404,8 +408,30 @@ def candidate_as_record(a_candidate: Resource) -> List:
     if len(filtered) != 1:
         raise ValueError(f"Expected exactly 1 row, found {len(filtered)}")
 
+    rate = filtered.iloc[0]["measureScore.rate"]
+    representation.append(float(rate))
+
+
+    
+    
     denominator = filtered.iloc[0]["measureScore.denominator"]
     representation.append(int(denominator))
+    
+    comparator_type = str(a_candidate.value(SLOWMO.RegardingComparator / SLOWMO.DisplayName))
+    representation.append(comparator_type)
+
+    filtered_comparator = context.comparator_df[
+            (
+                context.comparator_df["measure"]
+                == str(a_candidate.value(SLOWMO.RegardingMeasure).identifier)
+            )
+            & (context.comparator_df["period.start"] == context.performance_month)
+            & (context.comparator_df["group.code"] == str(a_candidate.value(SLOWMO.RegardingComparator).identifier))
+        ]
+    comparator_value = filtered_comparator.iloc[0]["measureScore.rate"]
+    representation.append(float(comparator_value))
+
+
 
     return representation
 
