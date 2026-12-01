@@ -1,5 +1,5 @@
 # Precision Feedback Knowledge Base (PFKB)
-![](https://img.shields.io/badge/stable_version-v1.8-blue)
+![](https://img.shields.io/badge/stable_version-v1.9-blue)
 
 PFKB is a collection of models and algorithms for the purpose of generating precision feedback. It is designed to be used by [SCAFFOLD](https://github.com/Display-Lab/scaffold) (Scalable Coaching and Appreciation Feedback For Optimal Learning and Decision-making), a precision feedback system. processing clinical performance data to identify coaching and appreciation feedback messages that may represent the highest-value performance information an organization has for healthcare professionals to learn to improve and sustain their clinical performance.
 
@@ -51,7 +51,7 @@ The knowledge base contains files on a spectrum of developmental states, from ro
 
 |Release Pair| Knowledge Base Version | Software Pipeline Version | 
 |-|-|-|
-| 2/12/25 | ![Knowledge-Base](https://img.shields.io/badge/version-v1.8-blue) | ![SCAFFOLD](https://img.shields.io/badge/version-v2.2-blue) |
+| 2/12/25 | ![Knowledge-Base](https://img.shields.io/badge/version-v1.9-blue) | ![SCAFFOLD](https://img.shields.io/badge/version-v2.2-blue) |
 
 
 
