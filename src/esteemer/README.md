@@ -19,7 +19,7 @@ my-scaffold-esteemer/
 ## 2. Add scaffold-sdk to your package
 If you are using uv the following command will add scaffold-sdk as a dependency to your package:
 ```
-uv add https://github.com/Display-Lab/scaffold/releases/download/v2.1.4/scaffold_sdk-0.1.0-py3-none-any.whl
+uv add https://github.com/Display-Lab/scaffold/releases/download/v2.2/scaffold_sdk-0.1.0-py3-none-any.whl
 ```
 
 So your pyproject.toml will include the following:
@@ -30,7 +30,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-scaffold-sdk = { url = "https://github.com/Display-Lab/scaffold/releases/download/v2.1.4/scaffold_sdk-0.1.0-py3-none-any.whl" }
+scaffold-sdk = { url = "https://github.com/Display-Lab/scaffold/releases/download/v2.2/scaffold_sdk-0.1.0-py3-none-any.whl" }
 ```
 
 ## 3. Add plugin metadata and entry point
@@ -53,7 +53,7 @@ my_plugin = "my_scaffold_esteemer.plugin:MyPluginEsteemer"
 where = ["src"]
 
 [tool.uv.sources]
-scaffold-sdk = { url = "https://github.com/Display-Lab/scaffold/releases/download/v2.1.4/scaffold_sdk-0.1.0-py3-none-any.whl" }
+scaffold-sdk = { url = "https://github.com/Display-Lab/scaffold/releases/download/v2.2/scaffold_sdk-0.1.0-py3-none-any.whl" }
 ```
 
 ## 3. Implement the Esteemer class
