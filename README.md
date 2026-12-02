@@ -115,6 +115,10 @@ ENV_PATH=/user/.../.env.dev pipeline batch '/path/to/input/folder/' --max-files 
 ```
 Use --max-files if you need to limit the number of files to process.
 
+Use `--output PATH` to put generated files in `PATH/messages`. For example,
+`--output .` writes to a `messages` folder in the current working directory.
+Without this option, messages are written next to the input JSON files.
+
 If you need to run the pipeline on a specific json input file use 
 
 ```zsh
@@ -134,6 +138,14 @@ ENV_PATH=/user/.../.env.dev pipeline batch-csv '/path/to/performance/data/folder
 ```
 
 Use --performance-month to set the performance month for batch_csv command and optional --max-files to limit the cases to process for development.
+
+Use `--output PATH` to write to `PATH/messages`, or `--output .` for a
+`messages` folder in the current working directory. By default, the folder is
+created in the parent directory of the CSV input folder.
+
+For `batch-csv`, `candidates.csv` is generated in the `messages` folder when
+the environment file sets `log_level=INFO` or `log_level=DEBUG`. It is not
+generated in `--stats-only` mode.
 
 To run SCAFFOLD on the Sandbox Hospital Quality Dashboard Usecase, use the following command from the root of SCAFFOLD
 

@@ -50,6 +50,10 @@ def batch(
             help="Only simulate processing; count successes and failures and additional stats",
         ),
     ] = False,
+    output: Annotated[
+        pathlib.Path,
+        typer.Option("--output", help="Parent directory for the messages folder"),
+    ] = None,
 ) -> None:
     startup.startup()
 
@@ -63,6 +67,8 @@ def batch(
         )
         raise SystemExit(1)
 
+    default_output = file_path if file_path.is_dir() else file_path.parent
+    directory = (output if output is not None else default_output) / "messages"
     success_count = 0
     failure_count = 0
 
@@ -86,7 +92,6 @@ def batch(
                 raise e
 
             if not stats_only:
-                directory = input_file.parent / "messages"
                 os.makedirs(directory, exist_ok=True)
 
                 new_filename = (
@@ -115,7 +120,7 @@ def batch(
     logger.info(f"Successful: {success_count}, Failed: {failure_count}")
     analyse_responses()
     if not stats_only:
-        analyse_candidates(file_path / "messages" / "candidates.csv")
+        analyse_candidates(directory / "candidates.csv")
 
 
 @cli.command()
@@ -139,11 +144,18 @@ def batch_csv(
             help="Only simulate processing; count successes and failures and additional stats",
         ),
     ] = False,
+    output: Annotated[
+        pathlib.Path,
+        typer.Option("--output", help="Parent directory for the messages folder"),
+    ] = None,
 ):
     startup.startup(
         performance_data_path=performance_data_path, performance_m=performance_month
     )
 
+    directory = (
+        output if output is not None else performance_data_path.parent
+    ) / "messages"
     success_count = 0
     failure_count = 0
     for subject in (
@@ -156,7 +168,6 @@ def batch_csv(
             except Exception as e:
                 raise e
             if not stats_only:
-                directory = performance_data_path.parent / "messages"
                 os.makedirs(directory, exist_ok=True)
 
                 new_filename = (
@@ -185,7 +196,7 @@ def batch_csv(
     logger.info(f"Successful: {success_count}, Failed: {failure_count}")
     analyse_responses()
     if not stats_only and logger.at_least("INFO"):
-        analyse_candidates(performance_data_path.parent / "messages" / "candidates.csv")
+        analyse_candidates(directory / "candidates.csv")
 
 
 @cli.command()
