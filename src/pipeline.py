@@ -75,7 +75,8 @@ def pipeline():
             settings,
         )
         pc.prep_data_for_graphing()  # Setup dataframe of one measure, cleaned for graphing
-        pc.fill_missing_months()  # Fill holes in dataframe where they exist
+        if settings.generate_image:
+            pc.fill_missing_months()  # Fill holes in dataframe where they exist
         pc.set_timeframe()  # Ensure no less than three months being graphed
         pc.finalize_text()  # Finalize text message and labels
         pc.graph_controller()  # Select and run graphing based on display type
