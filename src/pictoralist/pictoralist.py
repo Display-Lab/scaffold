@@ -131,11 +131,15 @@ class Pictoralist:
             / self.performance_data["measureScore.denominator"]
             * 100.0
         )  # convert preformance ratio to percentage
+        self.performance_data["comparator_level"] = (
+            self.performance_data["comparator_level"] * 100.0
+        )  # convert comparator ratio to percentage
         
         if "http://purl.obolibrary.org/obo/PSDO_0000094" in self.performance_data.columns:        
-            self.performance_data["goal_percent"] = self.performance_data[
-                "http://purl.obolibrary.org/obo/PSDO_0000094"
-            ]  # convert MPOG goal ratio to percentage
+            self.performance_data["goal_percent"] = (
+                self.performance_data["http://purl.obolibrary.org/obo/PSDO_0000094"]
+                * 100.0
+            )  # convert MPOG goal ratio to percentage
 
         ## Drop extraneous columns of current dataframe
         cols_to_keep = [
@@ -228,7 +232,7 @@ class Pictoralist:
         )
         # Format "[comparator performance level]":
         self.message_text = self.message_text.replace(
-            "[comparator performance level]", f"{current_comparator_percent*100:.1f}%"
+            "[comparator performance level]", f"{current_comparator_percent:.1f}%"
         )
         ## Insert framework for linking to MPOG measure spec and dashboard link here if task ownership changes
 
