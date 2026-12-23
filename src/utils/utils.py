@@ -420,13 +420,19 @@ def candidate_as_record(a_candidate: Resource) -> List:
     comparator_type = str(a_candidate.value(SLOWMO.RegardingComparator / SLOWMO.DisplayName))
     representation.append(comparator_type)
 
+    # Trend messages such as Improving and Worsening have no comparator
+    comparator = a_candidate.value(SLOWMO.RegardingComparator)
+    if not isinstance(comparator, Resource):
+        representation.append(None)
+        return representation
+
     filtered_comparator = context.comparator_df[
             (
                 context.comparator_df["measure"]
                 == str(a_candidate.value(SLOWMO.RegardingMeasure).identifier)
             )
             & (context.comparator_df["period.start"] == context.performance_month)
-            & (context.comparator_df["group.code"] == str(a_candidate.value(SLOWMO.RegardingComparator).identifier))
+            & (context.comparator_df["group.code"] == str(comparator.identifier))
         ]
     comparator_value = filtered_comparator.iloc[0]["measureScore.rate"]
     representation.append(float(comparator_value))
